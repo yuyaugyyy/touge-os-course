@@ -1,4 +1,4 @@
-# educoder-lab-solver（头歌操作系统课程专用）
+# 头歌操作系统课程专用
 
 一份可直接交给 AI Agent 使用的 **Skill 文档**：通过 Chrome DevTools Protocol（CDP）接管已登录的浏览器，把网页里的 VNC 实验桌面当作可读写的命令行，结合对评测脚本的静态分析，完成**头歌（Educoder）平台「操作系统」课程**的实验/实训关卡并提交评测。
 
